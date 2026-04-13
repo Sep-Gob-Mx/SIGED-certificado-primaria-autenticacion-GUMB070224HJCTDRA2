@@ -1,0 +1,2 @@
+# SIGED-certificado-primaria-autenticacion-GUMB070224HJCTDRA2
+GUMB070224HJCTDRA2
